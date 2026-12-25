@@ -24,7 +24,7 @@ Quick Start
 Clone the repository:
 
 Bash
-git clone [https://github.com/](https://github.com/)<your-username>/Spy-game-telegram-bot.git
+git clone [https://github.com/](https://github.com/)kaisercore/Spy-game-telegram-bot.git
 cd Spy-game-telegram-bot
 Create and activate a virtual environment, then install dependencies:
 
